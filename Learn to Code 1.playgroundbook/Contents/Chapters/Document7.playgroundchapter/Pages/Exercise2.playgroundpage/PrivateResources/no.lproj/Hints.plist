@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Løs denne oppgaven, som er litt annerledes, ved å ta den eksisterende koden fra forrige øvelse og se om du kan få den til å fungere. Legg merke til at du må velge en annen handling når du blir blokkert både foran og til høyre, enn når du bare blir blokkert til høyre.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

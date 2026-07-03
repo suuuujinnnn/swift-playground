@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Hãy nhớ đọc các chú thích mã để hiểu mỗi phần đang thực hiện việc gì. Thậm chí việc đó có thể giúp bạn thực hiện một vài sửa đổi nhỏ với mã. Thay đổi thứ gì đó, chạy mã của bạn và xem có điều gì khác biệt. Lặp lại quy trình này để giúp bạn khám phá tất cả những nơi sẽ cá nhân hóa mã của mình.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Hãy bắt đầu bằng việc chạy mã được cung cấp. Hàm `navigateAroundWall()` sẽ di chuyển nhân vật của bạn đi hết quãng đường xung quanh một trong các bức tường trong thế giới câu đố. Hãy làm việc với mã hiện có, điều chỉnh mã để thu thập tất cả các viên ngọc và chuyển đổi công tắc ở góc xa nhất của thế giới.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

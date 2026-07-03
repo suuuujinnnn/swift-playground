@@ -1,0 +1,6 @@
+Name = "Điều chỉnh thuật toán của bạn";
+CopyCommandButtonTitle = "Sao chép mã của tôi từ trang trước";
+DefaultCommandButtonTitle = "Bắt đầu viết mã trên trang này";
+NavigateCommandButtonTitle = "Quay lại trang trước đó";
+NotReadyToCopyInstructions = "Trước khi bạn chuyển sang điều chỉnh thuật toán, hãy nhớ hoàn thành trang trước đó.";
+ReadyToCopyInstructions = "Bạn có thể đưa thuật toán từ trang trước đó sang để tiếp tục cải thiện.";

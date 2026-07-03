@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Sửa đổi điều kiện của [câu lệnh `if`](glossary://if%20statement) sao cho điều kiện đó kiểm tra các tọa độ có một cột lớn hơn `5` hoặc một hàng nhỏ hơn `4`. Hãy nhớ lại sự khác nhau giữa các toán tử [&amp;&amp;](glossary://logical%20AND%20operator) và [||](glossary://logical%20OR%20operator)!</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

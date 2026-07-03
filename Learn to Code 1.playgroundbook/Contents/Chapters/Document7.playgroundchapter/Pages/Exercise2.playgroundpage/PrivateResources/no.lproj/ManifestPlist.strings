@@ -1,0 +1,6 @@
+Name = "Tilpasse algoritmen din";
+CopyCommandButtonTitle = "Kopier koden min fra forrige side";
+DefaultCommandButtonTitle = "Begynn å kode på denne siden";
+NavigateCommandButtonTitle = "Gå tilbake til forrige side";
+NotReadyToCopyInstructions = "Fullfør den forrige siden før du går videre for å tilpasse algoritmen din.";
+ReadyToCopyInstructions = "Du kan ta med deg algoritmen din fra den forrige siden, slik at du kan fortsette å forbedre den.";

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Trước tiên, hãy tìm kiếm một khuôn mẫu trong câu đố. Khi bạn tìm thấy một khuôn mẫu, hãy cân nhắc những quy tắc và hướng dẫn sẽ giải quyết từng phần của khuôn mẫu đó. Khi bạn chỉ ra một phương pháp, hãy viết mã của mình.</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Hãy lưu ý rằng bất kỳ lúc nào có viên ngọc, đường đi sẽ chuyển sang bên phải. Bất kỳ lúc nào có công tắc, đường đi sẽ chuyển sang bên trái. Hãy sử dụng khuôn mẫu này để tạo ra thuật toán của bạn.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

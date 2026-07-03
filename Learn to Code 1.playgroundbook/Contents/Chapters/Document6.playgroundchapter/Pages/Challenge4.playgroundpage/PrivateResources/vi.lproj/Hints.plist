@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Kích cỡ của thế giới câu đố này sẽ thay đổi mỗi lần bạn chạy mã, nhưng thế giới câu đố sẽ luôn có hình dạng như một hình chữ nhật.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

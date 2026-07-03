@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Du må skrive to løkker. La den første – den [utvendige løkken](glossary://outer%20loop) – kjøre når figuren ikke er blokkert. La den andre – den [innvendige løkken](glossary://inner%20loop) – flytte figuren framover når den ikke står på en stein.   Den utvendige løkken fortsetter å kjøre den innvendige løkken til den utvendige løkken stoppes. På den måten kjøres den innvendige `while`-løkken helt til sluttbetingelsen er oppfylt.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

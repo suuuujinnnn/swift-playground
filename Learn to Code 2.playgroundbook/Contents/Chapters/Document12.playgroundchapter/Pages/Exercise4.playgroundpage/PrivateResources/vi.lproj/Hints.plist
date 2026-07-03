@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Gọi các [phương thức](glossary://method) trên `world` để thay đổi thế giới câu đố, thêm hoặc xóa bất kỳ phần nào mà bạn muốn thay đổi! Sau khi thêm một số viên ngọc và công tắc, hãy sử dụng nhân vật của bạn để giải câu đố mà bạn đã tạo.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

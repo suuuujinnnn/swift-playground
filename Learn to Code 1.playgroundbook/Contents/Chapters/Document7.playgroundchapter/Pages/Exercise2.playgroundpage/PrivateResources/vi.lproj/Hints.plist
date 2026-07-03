@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Sử dụng mã hiện có từ bài tập trước và xem liệu bạn có thể làm cho mã hoạt động để giải câu đố hơi khác biệt một chút này không. Hãy lưu ý rằng bây giờ bạn phải thực hiện một hành động khác khi bị chặn đường ở cả phía trước và bên phải, thay vì chỉ bị chặn đường ở bên phải.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Kall [metoder](glossary://method) i `world` for å endre oppgaveverdenen. Legg til eller fjern de delene du vil endre! Når du har lagt til noen steiner og brytere, bruker du figuren til å løse oppgaven du har laget.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

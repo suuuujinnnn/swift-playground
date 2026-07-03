@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Begynn med å kjøre koden som fulgte med. Funksjonen `navigateAroundWall()` flytter figuren hele veien rundt en av veggene i oppgaveverdenen. Arbeid med den eksisterende koden, og tilpass den for å hente alle steinene og veksle bryteren i hjørnet som ligger lengst unna i oppgaveverdenen.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

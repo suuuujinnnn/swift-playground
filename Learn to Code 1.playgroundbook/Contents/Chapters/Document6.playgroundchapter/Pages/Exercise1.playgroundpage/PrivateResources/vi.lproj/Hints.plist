@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Thêm một điều kiện vào vòng lặp `while` của bạn để chạy một khối mã đến chừng nào điều kiện đó là true.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

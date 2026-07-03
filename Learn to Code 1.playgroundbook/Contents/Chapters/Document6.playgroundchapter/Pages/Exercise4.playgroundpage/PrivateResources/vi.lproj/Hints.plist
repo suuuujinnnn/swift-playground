@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Bạn cần viết hai vòng lặp. Làm cho vòng lặp thứ nhất – [vòng lặp bên ngoài](glossary://outer%20loop) – chạy trong khi nhân vật của bạn không bị chặn đường. Làm cho vòng lặp thứ hai – [vòng lặp bên trong](glossary://inner%20loop) – di chuyển nhân vật của bạn về phía trước trong khi không ở trên viên ngọc.   Vòng lặp bên ngoài sẽ tiếp tục chạy vòng lặp bên trong đến khi vòng lặp bên ngoài dừng lại. Bằng cách này, vòng lặp `while` bên trong chạy liên tục đến khi đáp ứng điều kiện cuối cùng.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

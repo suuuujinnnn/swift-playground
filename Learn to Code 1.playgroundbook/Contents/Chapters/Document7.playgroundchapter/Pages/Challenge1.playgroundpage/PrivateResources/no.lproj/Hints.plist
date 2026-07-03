@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Begynn med å lete etter et mønster i oppgaven. Når du finner et mønster, tenker du gjennom hvilke regler og instruksjoner som kan løse hver del av mønsteret. Når du vet hva du skal gjøre, skriver du koden.</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Legg merke til at veien flyttes til høyre når det finnes steiner. Når det finnes brytere, flyttes veien til venstre. Bruk dette mønsteret til å lage algoritmen din.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

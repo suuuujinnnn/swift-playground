@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Hãy nhìn vào câu đố và xem liệu bạn có thể chỉ ra giải pháp sử dụng [vòng lặp](glossary://loop) không. Nhiều phương pháp khác nhau có hiệu quả không?</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

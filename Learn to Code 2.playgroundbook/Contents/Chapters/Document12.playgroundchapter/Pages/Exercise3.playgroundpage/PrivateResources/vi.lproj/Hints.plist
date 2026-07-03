@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Hints</key>
+	<array>
+		<dict>
+			<key>_LOCALIZABLE_</key>
+			<dict>
+				<key>Content</key>
+				<string>Bạn có thể sử dụng mã sau đây để tạo ra một [thể hiện](glossary://instance) của kiểu `Stair` và đặt thể hiện đó cùng lúc: `world.place(Stair(), facing: east, atColumn: 3, row: 3)`.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
